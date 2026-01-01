@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/PC/Downloads/index%20(3).html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تنبيه</title>
+  <style>
+    html, body {height:100%;margin:0;font-family:Arial;background:#bdbdbd;}
+    .overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;}
+    .alert{background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 8px 20px rgba(0,0,0,0.15);max-width:90%;min-width:260px;display:flex;flex-direction:column;gap:8px;}
+    .message{font-size:18px;color:#111;}
+    .sub-text{font-size:12px;color:#c62828;}
+    .close-btn{align-self:flex-end;background:transparent;border:none;color:#007aff;font-size:17px;cursor:pointer;}
+    .hidden{display:none!important;}
+  </style>
+</head>
+<body style="overflow: hidden;">
+  <div id="popup" class="overlay">
+    <div class="alert">
+      <div class="message">تم اختراق جهازك</div>
+      <div class="sub-text">لتفادي الاختراق يُنصح بإيقاف الاتصال بالإنترنت.</div>
+      <button id="close" class="close-btn">Close</button>
+    </div>
+  </div>
+<script>
+var popup=document.getElementById('popup');
+var btn=document.getElementById('close');
+document.body.style.overflow='hidden';
+btn.addEventListener('click',function(){popup.classList.add('hidden');document.body.style.overflow='';});
+</script>
+
+</body></html>
